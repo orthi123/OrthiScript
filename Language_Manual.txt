@@ -1,0 +1,55 @@
+==================================================
+              ORTHISCRIPT USER MANUAL
+==================================================
+
+1. INTRODUCTION[cite: 1]
+Orthiscript is a lightweight, custom programming language built for educational and compiler design purposes using Flex and Bison[cite: 1]. Its extension is `.os`[cite: 1].
+
+2. PREREQUISITES & COMPILATION[cite: 1]
+To compile Orthiscript from source, you need a Linux environment (or WSL on Windows) with `flex`, `bison`, `gcc`, and `make` installed[cite: 1].
+
+Open your terminal in the project directory and run[cite: 1]:
+    make[cite: 1]
+
+This will generate the compiler executable named `orthiscript`[cite: 1].
+
+3. RUNNING A PROGRAM[cite: 1]
+To execute an Orthiscript source file (e.g., `test.os`), run[cite: 1]:
+    ./orthiscript test.os[cite: 1]
+
+4. LANGUAGE SYNTAX & GRAMMAR GUIDE[cite: 1]
+
+- Variables & Assignment[cite: 1]:
+    x = 42;[cite: 1]
+    name_var = x + 10;[cite: 1]
+
+- Arithmetic Operators[cite: 1]:
+    Addition:       +[cite: 1]
+    Subtraction:    -[cite: 1]
+    Multiplication: *[cite: 1]
+    Division:       /[cite: 1]
+
+- Comparison Operators[cite: 1]:
+    Greater than:          >[cite: 1]
+    Less than:             <[cite: 1]
+    Equal to:              ==[cite: 1]
+    Not equal to:          !=[cite: 1]
+    Greater than or equal: >=[cite: 1]
+    Less than or equal:    <=[cite: 1]
+
+- Conditional Statements (if/else)[cite: 1]:
+    if (x > 5) {[cite: 1]
+        print(1);[cite: 1]
+    } else {[cite: 1]
+        print(0);[cite: 1]
+    }[cite: 1]
+
+- For Loop[cite: 1]:
+    for (i = 1; i <= 10; i = i + 1) {[cite: 1]
+        print(i);[cite: 1]
+    }[cite: 1]
+
+- Input/Output[cite: 1]:
+    print(x);      // Prints integer value to console[cite: 1]
+    input(user_val); // Prompts user for runtime integer input[cite: 1]
+==================================================[cite: 1]
